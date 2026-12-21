@@ -1,0 +1,99 @@
+{
+  "global_moran_i": {
+    "i": 0.576,
+    "p": 0.001,
+    "z": 28.6883,
+    "interpretation": "显著正向空间自相关，高值-高值聚集与低值-低值聚集并存"
+  },
+  "categories": [
+    {
+      "name": "服装鞋帽皮具店",
+      "count": 7119,
+      "observed_distance_m": 24.37,
+      "expected_distance_m": 345.92,
+      "r_value": 0.0704,
+      "z_score": -149.93,
+      "p_value": 0.0,
+      "pattern": "极度集聚",
+      "confidence": "99%"
+    },
+    {
+      "name": "专卖店",
+      "count": 9784,
+      "observed_distance_m": 23.41,
+      "expected_distance_m": 295.36,
+      "r_value": 0.0793,
+      "z_score": -173.49,
+      "p_value": 0.0,
+      "pattern": "极度集聚",
+      "confidence": "99%"
+    },
+    {
+      "name": "家电电子卖场",
+      "count": 542,
+      "observed_distance_m": 104.57,
+      "expected_distance_m": 1253.28,
+      "r_value": 0.0834,
+      "z_score": -40.94,
+      "p_value": 0.0,
+      "pattern": "高度集聚",
+      "confidence": "99%"
+    },
+    {
+      "name": "便民商店/便利店",
+      "count": 13877,
+      "observed_distance_m": 22.68,
+      "expected_distance_m": 247.93,
+      "r_value": 0.0915,
+      "z_score": -205.14,
+      "p_value": 0.0,
+      "pattern": "高度集聚",
+      "confidence": "99%"
+    },
+    {
+      "name": "文化用品店",
+      "count": 1878,
+      "observed_distance_m": 68.79,
+      "expected_distance_m": 673.67,
+      "r_value": 0.1021,
+      "z_score": -74.2,
+      "p_value": 0.0,
+      "pattern": "高度集聚",
+      "confidence": "99%"
+    },
+    {
+      "name": "特色商业街",
+      "count": 73,
+      "observed_distance_m": 348.66,
+      "expected_distance_m": 3409.7,
+      "r_value": 0.1023,
+      "z_score": -14.65,
+      "p_value": 0.0,
+      "pattern": "高度集聚",
+      "confidence": "99%"
+    },
+    {
+      "name": "体育用品店",
+      "count": 432,
+      "observed_distance_m": 153.21,
+      "expected_distance_m": 1404.91,
+      "r_value": 0.1091,
+      "z_score": -35.31,
+      "p_value": 0.0,
+      "pattern": "高度集聚",
+      "confidence": "99%"
+    },
+    {
+      "name": "超级市场",
+      "count": 2488,
+      "observed_distance_m": 78.44,
+      "expected_distance_m": 585.8,
+      "r_value": 0.1339,
+      "z_score": -82.47,
+      "p_value": 0.0,
+      "pattern": "相对集聚",
+      "confidence": "99%"
+    }
+  ],
+  "note": "所有业态均通过 99% 置信度检验（p=0.000000, |Z| > 2.58），全业态 ANN 指数 R 均显著小于 1"
+}

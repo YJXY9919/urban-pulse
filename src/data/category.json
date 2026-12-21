@@ -1,0 +1,56 @@
+[
+  {
+    "name": "商场",
+    "code": "060100",
+    "count": 478,
+    "percentage": 0.94
+  },
+  {
+    "name": "便民商店/便利店",
+    "code": "060200",
+    "count": 13540,
+    "percentage": 26.75
+  },
+  {
+    "name": "家电电子卖场",
+    "code": "060300",
+    "count": 4291,
+    "percentage": 8.48
+  },
+  {
+    "name": "超级市场",
+    "code": "060400",
+    "count": 2583,
+    "percentage": 5.1
+  },
+  {
+    "name": "文化用品店",
+    "code": "060800",
+    "count": 1054,
+    "percentage": 2.08
+  },
+  {
+    "name": "体育用品店",
+    "code": "060900",
+    "count": 687,
+    "percentage": 1.36
+  },
+  {
+    "name": "特色商业街",
+    "code": "061000",
+    "count": 247,
+    "percentage": 0.49
+  },
+  {
+    "name": "服装鞋帽皮具店",
+    "code": "061100",
+    "count": 7906,
+    "percentage": 15.62
+  },
+  {
+    "name": "专卖店",
+    "code": "061200",
+    "count": 19839,
+    "percentage": 39.19
+  }
+]

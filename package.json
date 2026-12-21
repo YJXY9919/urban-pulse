@@ -1,0 +1,23 @@
+{
+  "name": "urban-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Urban Pulse - 武汉市零售商业空间分析与可视化决策平台",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tweenjs/tween.js": "^25.0.0",
+    "d3-geo": "^3.1.1",
+    "echarts": "^6.1.0",
+    "three": "^0.185.0",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0"
+  }
+}

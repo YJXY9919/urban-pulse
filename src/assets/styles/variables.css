@@ -1,0 +1,64 @@
+/* ============================================
+   Urban Pulse — CSS Variables
+   Spatial Intelligence Design System
+   ============================================ */
+
+:root {
+    /* ---- 背景 ---- */
+    --bg-deep: #07111f;
+    --bg-panel: rgba(17, 32, 55, 0.72);
+    --bg-card: rgba(17, 32, 55, 0.58);
+    --bg-hover: rgba(23, 42, 69, 0.82);
+
+    /* ---- 主色 ---- */
+    --blue: #3aa0ff;
+    --blue-soft: rgba(58, 160, 255, 0.18);
+    --blue-glow: rgba(58, 160, 255, 0.45);
+
+    /* ---- 强调色 ---- */
+    --green: #42f5d7;
+    --green-soft: rgba(66, 245, 215, 0.15);
+    --green-glow: rgba(66, 245, 215, 0.4);
+
+    /* ---- 辅助色 ---- */
+    --yellow: #ffc857;
+    --yellow-soft: rgba(255, 200, 87, 0.12);
+
+    /* ---- 文字 ---- */
+    --text-title: #f5f8fa;
+    --text-body: #b9c7d5;
+    --text-desc: #71839a;
+    --text-muted: #4a5b6e;
+
+    /* ---- 边框 ---- */
+    --border: rgba(58, 160, 255, 0.22);
+    --border-light: rgba(58, 160, 255, 0.1);
+    --border-glow: rgba(58, 160, 255, 0.5);
+
+    /* ---- 尺寸 ---- */
+    --header-h: 80px;
+    --bottom-h: 260px;
+    --side-w: 420px;
+    --page-w: 1920px;
+    --page-h: 1080px;
+
+    /* ---- 圆角 ---- */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+
+    /* ---- 阴影 ---- */
+    --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.35);
+    --shadow-glow: 0 0 18px var(--blue-glow);
+    --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.45);
+
+    /* ---- 过渡 ---- */
+    --ease: cubic-bezier(0.4, 0, 0.2, 1);
+    --duration: 0.28s;
+    --duration-slow: 0.45s;
+
+    /* ---- 字体 ---- */
+    --font-family:
+        "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+    --font-number: "DIN", "DIN Alternate", "HarmonyOS Sans", monospace;
+}

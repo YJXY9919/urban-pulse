@@ -1,0 +1,27 @@
+{
+  "title": "武汉市零售商业空间分布概况",
+  "total_shops": 50625,
+  "total_categories": 9,
+  "total_districts_in_data": 11,
+  "study_area": "武汉市中心城区",
+  "data_source": "高德地图POI (Web Service API v3)",
+  "coordinate_system": "WGS84",
+  "bounding_box": {
+    "lng_min": 114.0944,
+    "lng_max": 114.4946,
+    "lat_min": 30.3825,
+    "lat_max": 30.6823
+  },
+  "summary": {
+    "highest_density_district": "江汉区",
+    "highest_density_value": 193.0,
+    "most_shops_district": "洪山区",
+    "most_shops_count": 9969,
+    "top_category": "专卖店",
+    "top_category_count": 19839,
+    "global_moran_i": 0.576,
+    "moran_p_value": 0.001,
+    "moran_z_score": 28.6883,
+    "moran_interpretation": "显著正向空间自相关，商业空间集聚非随机形成"
+  }
+}

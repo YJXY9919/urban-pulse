@@ -1,0 +1,90 @@
+[
+  {
+    "district": "江汉区",
+    "shop_count": 5485,
+    "area_km2": 28.42,
+    "density": 193.01,
+    "is_central": true,
+    "score": 82.0
+  },
+  {
+    "district": "硚口区",
+    "shop_count": 4600,
+    "area_km2": 41.44,
+    "density": 111.01,
+    "is_central": true,
+    "score": 53.0
+  },
+  {
+    "district": "武昌区",
+    "shop_count": 7644,
+    "area_km2": 96.59,
+    "density": 79.14,
+    "is_central": true,
+    "score": 55.3
+  },
+  {
+    "district": "江岸区",
+    "shop_count": 6149,
+    "area_km2": 82.02,
+    "density": 74.97,
+    "is_central": true,
+    "score": 48.0
+  },
+  {
+    "district": "汉阳区",
+    "shop_count": 5165,
+    "area_km2": 110.29,
+    "density": 46.83,
+    "is_central": true,
+    "score": 35.3
+  },
+  {
+    "district": "青山区",
+    "shop_count": 2424,
+    "area_km2": 89.93,
+    "density": 26.95,
+    "is_central": true,
+    "score": 18.1
+  },
+  {
+    "district": "洪山区",
+    "shop_count": 9969,
+    "area_km2": 513.7,
+    "density": 19.41,
+    "is_central": true,
+    "score": 46.0
+  },
+  {
+    "district": "东西湖区",
+    "shop_count": 3798,
+    "area_km2": 498.28,
+    "density": 7.62,
+    "is_central": false,
+    "score": 17.6
+  },
+  {
+    "district": "江夏区",
+    "shop_count": 3714,
+    "area_km2": 2044.88,
+    "density": 1.82,
+    "is_central": false,
+    "score": 15.5
+  },
+  {
+    "district": "蔡甸区",
+    "shop_count": 1663,
+    "area_km2": 1106.94,
+    "density": 1.5,
+    "is_central": false,
+    "score": 7.1
+  },
+  {
+    "district": "黄陂区",
+    "shop_count": 14,
+    "area_km2": 2254.19,
+    "density": 0.01,
+    "is_central": false,
+    "score": 0.1
+  }
+]

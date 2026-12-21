@@ -1,0 +1,62 @@
+[
+  {
+    "rank": 1,
+    "name": "江汉路商圈",
+    "district": "江汉区/江岸区",
+    "description": "武汉最显著商业核心热点，全市零售密度最高区域"
+  },
+  {
+    "rank": 2,
+    "name": "楚河汉街",
+    "district": "武昌区",
+    "description": "高等级商业中心，轨道交通核心节点"
+  },
+  {
+    "rank": 3,
+    "name": "光谷商圈",
+    "district": "洪山区",
+    "description": "东南方向新兴商业增长极，高校周边商业集聚"
+  },
+  {
+    "rank": 4,
+    "name": "中南路商圈",
+    "district": "武昌区",
+    "description": "轨道交通换乘枢纽，武昌传统商业核心"
+  },
+  {
+    "rank": 5,
+    "name": "汉口核心区",
+    "district": "江汉区",
+    "description": "传统商业中心，多线换乘形成的超大型商业核心"
+  },
+  {
+    "rank": 6,
+    "name": "广埠屯电子商圈",
+    "district": "洪山区",
+    "description": "家电电子专业市场集聚区，武汉IT消费中心"
+  },
+  {
+    "rank": 7,
+    "name": "街道口商圈",
+    "district": "洪山区",
+    "description": "高校周边商业与轨道交通双重驱动"
+  },
+  {
+    "rank": 8,
+    "name": "徐东商圈",
+    "district": "洪山区/武昌区",
+    "description": "跨江商业节点，长江二桥过江第一站"
+  },
+  {
+    "rank": 9,
+    "name": "王家湾商圈",
+    "district": "汉阳区",
+    "description": "汉阳区商业核心，3/4号线换乘枢纽"
+  },
+  {
+    "rank": 10,
+    "name": "司门口商圈",
+    "district": "武昌区",
+    "description": "武昌传统老牌商圈，历史文化街区"
+  }
+]
