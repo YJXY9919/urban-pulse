@@ -11,6 +11,16 @@
 | 规律分析 | `/analysis` | Moran's I 全局空间自相关、LISA 冷热点聚集、ANN 最近邻指数分析 |
 | 决策建议 | `/decision` | 商业成熟区 / 发展区 / 潜力区 / 优化区划分，分区建议与投资方向参考 |
 
+## 界面预览
+
+| 数据总览：概况、Top10 商圈、类别占比与三维地图联动 | 空间分布：类别筛选、POI 点位与行政区数量分布 |
+| --- | --- |
+| ![数据总览](docs/screenshots/dashboard.jpg) | ![空间分布](docs/screenshots/spatial.jpg) |
+
+| 规律分析：Moran's I、LISA 冷热点与 ANN 集聚分析 | 决策建议：分区类型、活力排名与投资方向参考 |
+| --- | --- |
+| ![规律分析](docs/screenshots/analysis.jpg) | ![决策建议](docs/screenshots/decision.jpg) |
+
 ## 技术栈
 
 - 框架：Vue 3、Vue Router 4（hash 路由）
@@ -37,6 +47,7 @@ src/
 ├── router/      # 路由配置
 └── data/        # 静态统计与采样数据（JSON / mockData.js）
 public/data/     # 行政区划 GeoJSON
+docs/screenshots/ # 界面预览截图
 ```
 
 ## 数据说明
